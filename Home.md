@@ -8,3 +8,4 @@ un antiquaire achète une valise pour 100CHF aux enchères, cette valise contien
 
 ## Idée : 
 Proposer une app web permettant à l'antiquaire de gérer les lots, articles achetés afin de fournir le bénéfice sans calcul de sa part. Cela lui permettrai d'avoir une vue d'ensemble sur ses achats/ventes.
+Le bénéfice serait calculé sur chaque article et sur le lot.
